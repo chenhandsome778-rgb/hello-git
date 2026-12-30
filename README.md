@@ -1,0 +1,4 @@
+# hello-git
+
+这是我用 Git 推送的第一个 GitHub 仓库。
+
